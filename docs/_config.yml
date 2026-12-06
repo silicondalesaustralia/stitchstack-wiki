@@ -1,0 +1,38 @@
+title: StitchStack Wiki
+description: Operator documentation for the StitchStack marketing attribution platform
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+url: https://silicondalesaustralia.github.io
+baseurl: /stitchstack-wiki
+
+permalink: pretty
+search_enabled: true
+heading_anchors: true
+color_scheme: light
+
+aux_links:
+  "Product":
+    - "https://stitchstack.app"
+  "Code":
+    - "https://github.com/silicondalesaustralia/perform"
+
+footer_content: "StitchStack · Silicon Dales"
+
+callouts_level: quiet
+callouts:
+  note:
+    title: Note
+    color: blue
+  warning:
+    title: Warning
+    color: yellow
+
+# Build only from docs/
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

@@ -1,5 +1,7 @@
 # StitchStack wiki
 
-Product documentation lives on the **Wiki** tab:
+Published as **GitHub Pages**:
 
-https://github.com/silicondalesaustralia/stitchstack-wiki/wiki
+https://silicondalesaustralia.github.io/stitchstack-wiki/
+
+Source Markdown lives in [`docs/`](docs/).
